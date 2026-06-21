@@ -1,19 +1,19 @@
-import type { Metadata } from "next";
-import "./globals.css"; // This links your Tailwind styles
+import "./globals.css";
 
-export const metadata: Metadata = {
+export const metadata = {
   title: "Adarsh Rout | Portfolio Hub",
-  description: "Engineer & Brand Strategist Dashboard",
+  description: "Data Engineer Dashboard",
 };
 
 export default function RootLayout({
   children,
-}: Readonly<{
+}: {
   children: React.ReactNode;
-}>) {
+}) {
   return (
-    <html lang="en">
-      <body className="antialiased m-0 p-0 bg-stone-950 overflow-hidden">
+    <html lang="en" className="h-full w-full overflow-hidden">
+      <head />
+      <body className="h-full w-full m-0 p-0 overflow-hidden bg-stone-950 text-white antialiased">
         {children}
       </body>
     </html>
